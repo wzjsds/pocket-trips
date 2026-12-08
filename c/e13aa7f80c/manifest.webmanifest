@@ -1,0 +1,16 @@
+{
+  "name": "成都 3 天顺路攻略",
+  "short_name": "成都攻略",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#243244",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
