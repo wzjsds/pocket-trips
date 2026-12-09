@@ -1,4 +1,4 @@
-const CACHE_NAME = "trip-e13aa7f80c-cd576604fc";
+const CACHE_NAME = "trip-e13aa7f80c-142608bad1";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.png"];
 
 self.addEventListener("install", (event) => {
